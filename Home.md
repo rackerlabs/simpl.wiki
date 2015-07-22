@@ -20,9 +20,10 @@ Go to step 2 once your "bump version" PR is merged into [checkmate/simpl@master]
 
 You could verify this by running:
 
+bash
 ```
-$ git ls-remote https://github.com/checkmate/simpl master
-$ git rev-parse HEAD
+git ls-remote https://github.com/checkmate/simpl master
+git rev-parse HEAD
 ```
 
 Making sure that the commit hashes are the same.
@@ -32,8 +33,8 @@ Making sure that the commit hashes are the same.
 
 You need to be a maintainer of simpl on PyPI with your `~/.pypirc` configured in order to run the following command:
 
-```
-$ python setup.py sdist bdist_wheel upload
+```bash
+python setup.py sdist bdist_wheel upload
 ```
 
 #### 4. Create a release through the GitHub UI:
@@ -48,19 +49,19 @@ As seen here: https://github.com/checkmate/simpl/releases/tag/v0.4.0
 
 Run these commands to generate the changelog:
 
-```
-$ git fetch --all --tags
-$ git checkout <new_version_tag>
-$ git log --date=short --no-color \
-    --pretty=format:'%h :heavy_minus_sign: %s :small_blue_diamond: %an' \
-    <previous_version_tag>..HEAD
+```bash
+git fetch --all --tags
+git checkout <new_version_tag>
+git log --date=short --no-color \
+  --pretty=format:'%h :heavy_minus_sign: %s :small_blue_diamond: %an' \
+  <previous_version_tag>..HEAD
 ```
 
 #### 6. Go back to the release you published at https://github.com/checkmate/simpl/releases and paste the changelog into the release description.
 
 The previous published release through GitHub was a "pre-release" if you checked the box, so change this to a final release (by un-checking the pre-release box) once you have verified that you can install the latest version by running
 
-```
-$ pip install -U simpl
-$ python -c 'import simpl;print(simpl.__version__)'
+```bash
+pip install -U simpl
+python -c 'import simpl;print(simpl.__version__)'
 ```
