@@ -20,8 +20,7 @@ Go to step 2 once your "bump version" PR is merged into [checkmate/simpl@master]
 
 You could verify this by running:
 
-bash
-```
+```bash
 git ls-remote https://github.com/checkmate/simpl master
 git rev-parse HEAD
 ```
