@@ -42,7 +42,7 @@ Check the `This is a pre-release` box since you will need to edit and verify you
 
 #### 5. Generate a changelog
 
-As seen here: https://github.com/checkmate/simpl/releases/tag/v0.1.7
+As seen here: https://github.com/checkmate/simpl/releases/tag/v0.4.0
 
 Run these commands to generate the changelog:
 
