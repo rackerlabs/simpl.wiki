@@ -56,7 +56,9 @@ git log --date=short --no-color \
   <previous_version_tag>..HEAD
 ```
 
-#### 6. Go back to the release you published at https://github.com/checkmate/simpl/releases and paste the changelog into the release description. Also include a link to the package version on PyPI in the release description.
+#### 6. Go back to the release you published at https://github.com/checkmate/simpl/releases and paste the changelog into the release description.
+
+Also include a link to the package version on PyPI in the release description. e.g. https://pypi.python.org/pypi/simpl/0.4.0
 
 The previous published release through GitHub was a "pre-release" if you checked the box, so change this to a final release (by un-checking the pre-release box) once you have verified that you can install the latest version by running
 
