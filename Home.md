@@ -2,7 +2,7 @@
 
 #### 1. Create a pull-request to bump the version.
 
-Bump the version number in [`simpl/__about__.py`](https://github.com/checkmate/simpl/blob/master/simpl/__about__.py). 
+Bump the version number (the `__version__` variable) in [`simpl/__about__.py`](https://github.com/checkmate/simpl/blob/master/simpl/__about__.py). 
 
 https://github.com/checkmate/simpl/compare
 
