@@ -28,7 +28,7 @@ git rev-parse HEAD
 Making sure that the commit hashes are the same.
 
 
-#### 3. Run the `upload` command thru `setup.py` and publish a source distribution and a universal wheel
+#### 3. Run the `upload` command thru `setup.py` to publish a source distribution and a universal wheel
 
 You need to be a maintainer of [simpl on PyPI](https://pypi.python.org/pypi/simpl) with your `~/.pypirc` configured in order to run the following command:
 
