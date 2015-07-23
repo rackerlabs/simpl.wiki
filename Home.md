@@ -36,6 +36,20 @@ You need to be a maintainer of [simpl on PyPI](https://pypi.python.org/pypi/simp
 python setup.py sdist bdist_wheel upload
 ```
 
+Your `~/.pypirc` should probably look like this:
+
+```ini
+[distutils]
+index-servers =
+    pypi
+
+[pypi]
+username: <pypi_username>
+password: <pypi_password>
+```
+
+See https://docs.python.org/2/distutils/packageindex.html#the-pypirc-file for more details on the `.pypirc` file.
+
 #### 4. Create a release through the GitHub UI:
 
 https://github.com/checkmate/simpl/releases/new
