@@ -15,7 +15,7 @@ to lookup the most recent release.
 The following assumes you have a remote called `upstream` pointing to `github.com/checkmate/simpl`. Once you know what the most recent release was, for example `v0.3.1` run:
 
 ```
-git log v0.3.1..upstream/master
+git log --date=short --pretty="%s - %ad - %s - %an" v0.3.1..upstream/master
 ```
 
 This will show you the list of commits you're about to release, and you'll be able to choose a major, minor, or patch release. Take note of these commits and messages, you'll copy them into the description of the pull request you're about to create.
