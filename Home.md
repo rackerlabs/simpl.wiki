@@ -12,9 +12,7 @@ git tag --list | grep '^v' | sort -r
 ```
 to lookup the most recent release.
 
-Once you know what the most recent release was, for example `v0.3.1` run:
-
-The following assumes you have a remote called `upstream` pointing to `github.com/checkmate/simpl`
+The following assumes you have a remote called `upstream` pointing to `github.com/checkmate/simpl`. Once you know what the most recent release was, for example `v0.3.1` run:
 
 ```
 git log v0.3.1..upstream/master
