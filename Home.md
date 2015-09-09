@@ -18,7 +18,7 @@ The following assumes you have a remote called `upstream` pointing to `github.co
 git log v0.3.1..upstream/master
 ```
 
-This will show you the list of commits you're about to release, and you'll be able to choose a major, minor, or patch release.
+This will show you the list of commits you're about to release, and you'll be able to choose a major, minor, or patch release. Take note of these commits and messages, you'll copy them into the description of the pull request you're about to create.
 
 #### 1. Create a pull-request to bump the version
 
