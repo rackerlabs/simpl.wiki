@@ -2,7 +2,7 @@
 
 #### 0. Find out what changes/commits you are releasing
 
-This will allow you to increment the version appropriately. The following assumes you have a remote called `upstream` pointing to `github.com/checkmate/simpl`
+This will allow you to increment the version appropriately.
 
 Run
 
@@ -15,6 +15,8 @@ to lookup the most recent release.
 Once you know what the most recent release was, for example `v0.3.1` run:
 
 ```
+# This assumes you have a remote called `upstream`
+# pointing to `github.com/checkmate/simpl`
 git log v0.3.1..upstream/master
 ```
 
