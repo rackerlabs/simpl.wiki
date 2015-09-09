@@ -8,7 +8,7 @@ Run
 
 ```
 git fetch --all --tags
-git tag --list | grep '^v'
+git tag --list | grep '^v' | sort -r
 ```
 to lookup the most recent release.
 
