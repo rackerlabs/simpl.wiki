@@ -1,5 +1,25 @@
 ## Cutting a release
 
+#### 0. Find out what changes/commits you are releasing
+
+This will allow you to increment the version appropriately. The following assumes you have a remote called `upstream` pointing to `github.com/checkmate/simpl`
+
+Run
+
+```
+git fetch --all --tags
+git tag --list | grep '^v'
+```
+to lookup the most recent release.
+
+Once you know what the most recent release was, for example `v0.3.1` run:
+
+```
+git log v0.3.1..upstream/master
+```
+
+This will show you the list of commits you're about to release, and you'll be able to choose a major, minor, or patch release.
+
 #### 1. Create a pull-request to bump the version.
 
 Bump the version number (the `__version__` variable) in [`simpl/__about__.py`](https://github.com/checkmate/simpl/blob/master/simpl/__about__.py). 
