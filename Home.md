@@ -14,9 +14,9 @@ to lookup the most recent release.
 
 Once you know what the most recent release was, for example `v0.3.1` run:
 
+The following assumes you have a remote called `upstream` pointing to `github.com/checkmate/simpl`
+
 ```
-# This assumes you have a remote called `upstream`
-# pointing to `github.com/checkmate/simpl`
 git log v0.3.1..upstream/master
 ```
 
