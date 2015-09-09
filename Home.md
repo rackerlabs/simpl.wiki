@@ -72,7 +72,7 @@ See https://docs.python.org/2/distutils/packageindex.html#the-pypirc-file for mo
 
 #### 4. Create a release through the GitHub UI:
 
-https://github.com/checkmate/simpl/releases/new
+Go here: https://github.com/checkmate/simpl/releases/new
 
 Check the `This is a pre-release` box since you will need to edit and verify your release later. Click `Publish release`. This will create the new tag. Prefix the new version tag with a `v`, e.g. `v0.1.9`
 
@@ -84,10 +84,9 @@ Run these commands to generate the changelog:
 
 ```bash
 git fetch --all --tags
-git checkout <new_version_tag>
 git log --date=short --no-color \
   --pretty=format:'%h :heavy_minus_sign: %s :small_blue_diamond: %an' \
-  <previous_version_tag>..HEAD
+  <previous_version_tag>..<new_version_tag>
 ```
 
 #### 6. Go back to the release you published at https://github.com/checkmate/simpl/releases and paste the changelog into the release description.
