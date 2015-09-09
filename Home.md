@@ -20,7 +20,7 @@ git log v0.3.1..upstream/master
 
 This will show you the list of commits you're about to release, and you'll be able to choose a major, minor, or patch release.
 
-#### 1. Create a pull-request to bump the version.
+#### 1. Create a pull-request to bump the version
 
 Bump the version number (the `__version__` variable) in [`simpl/__about__.py`](https://github.com/checkmate/simpl/blob/master/simpl/__about__.py). 
 
